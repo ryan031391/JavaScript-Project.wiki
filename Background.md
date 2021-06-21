@@ -1,1 +1,1 @@
-### KingSlayer is a Javascript base, SRPG sytle game. You can control your characters to move on the board to beat your enemy. There are different characters in this game, and each character has his own speciality. Now make your own combo and fight!
+ KingSlayer is a Javascript base, SRPG sytle game. You can control your characters to move on the board to beat your enemy. There are different characters in this game, and each character has his own speciality. Now make your own combo and fight!
