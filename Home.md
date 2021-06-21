@@ -1,1 +1,2 @@
-Welcome to the JavaScript-Project wiki!
+Welcome to the My KingSlayer Game wiki!
+
